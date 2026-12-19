@@ -1,0 +1,9 @@
+# Large local model weights (downloaded from Hugging Face: Qwen/Qwen2.5-1.5B-Instruct)
+model/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local agent cache
+.agent-cache/
